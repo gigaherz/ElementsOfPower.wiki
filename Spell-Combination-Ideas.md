@@ -7,32 +7,49 @@ The idea is that spells will have a sequence with the following rules:
 
 ## Fire
 * Sets things on fire.
-* Gives Shape: cylinder (rising)
+* Gives Shape: call (around player)
 * As Modifier: intensity at the expense of duration
 
 ## Water
 * Flows.
-* Gives Shape: ball (expanding)
+* Gives Shape: ball (thrown)
 * As Modifier: lingers at the expense of intensity
 
 ## Air
 * Moves things around.
 * Gives Shape: cone (forward)
-* As Modifier: spreads
+* As Modifier: lightens (changes effect)
+  * Fire -> ?
+  * Air -> Levitation
+  * Water -> Mist
+  * Light -> ?
+  * Darkness -> ?
+  * Life -> ?
+  * Death -> ?
 
 ## Earth
 * Moves things around.
-* Gives Shape: ?
+* Gives Shape: line (in front of player)
 * As Modifier: hardens (changes effect)
+  * Fire -> Lava
+  * Air -> Dust
+  * Water -> nothing, not applicable to opposites
+  * Light -> Creates glowing blocks
+  * Darkness -> ?
+  * Life -> ?
+  * Death -> ?
 
 ## Light
 * Illuminates.
 * Gives Shape: beam
-* As Modifier: radiates (secondary sub-spells)
+* As Modifier: radiates (secondary sub-spells based on primary element)
+  * ? -> creates small spheres around the target
+  * ? -> throws small orbs in random directions
+  * ? -> creates secondary beams that chain to nearby entities
 
 ## Darkness
 * Illuminates.
-* Gives Shape: beam
+* Gives Shape: ?
 * As Modifier: compacts (reduces aoe range)
 
 ## Life
